@@ -20,7 +20,9 @@ api.use(cors());
 api.use(express.json());
 
 api.get("/", (req, res) => {
-  res.send("Everything looks fine");
+  res.send(
+    "Rutas disponibles: /cristobal, /daniel, /javier, /marc, /manuelda, /natalia, /nuria, /ouissam, /pepi, /ricardo, /santos"
+  );
 });
 
 api.use("/cristobal", routerCristobal);
