@@ -3,22 +3,22 @@ import { Router } from "express";
 
 export const routerSantos = Router();
 
-const { allChats, messages, notifications } = santosData;
+const { chatData, messagesData, notificationsData } = santosData;
 
 routerSantos.get("/", (req, res) => {
   res.json(
-    "Esta es la API de Santos, añade /chats, /notifications o /messages en la ruta para ver los datos correspondientes."
+    "Esta es la API de Santos, añade /chats, /notifications o /messagesData en la ruta para ver los datos correspondientes."
   );
 });
 
 routerSantos.get("/chats", (req, res) => {
-  res.json(allChats);
+  res.json(chatData);
 });
 
 routerSantos.get("/notifications", (req, res) => {
-  res.json(notifications);
+  res.json(notificationsData);
 });
 
 routerSantos.get("/messages", (req, res) => {
-  res.json(messages);
+  res.json(messagesData);
 });
