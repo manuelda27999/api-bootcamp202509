@@ -7,7 +7,7 @@ const { chatData, messagesData, notificationsData } = santosData;
 
 routerSantos.get("/", (req, res) => {
   res.json(
-    "Esta es la API de Santos, añade /chats, /notifications o /messagesData en la ruta para ver los datos correspondientes."
+    "Esta es la API de Santos, añade /chats, /notifications o /messages en la ruta para ver los datos correspondientes."
   );
 });
 
